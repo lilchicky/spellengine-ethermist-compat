@@ -1,9 +1,8 @@
 package dev.ivalea.spellengine_ethermist_compat.datagen;
 
-import dev.ivalea.ethermist.datagen.EMDatapackProvider;
 import dev.ivalea.ethermist.datagen.recipes.EMRecipeProvider;
 import dev.ivalea.ethermist.datagen.tags.EMBlockTagProvider;
-import dev.ivalea.ethermist.datagen.tags.EMItemTagProvider;
+import dev.ivalea.ethermist.datagen.tags.EMDamageTypeTagProvider;
 import dev.ivalea.spellengine_ethermist_compat.SpellEngineEthermistCompat;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -30,6 +29,8 @@ public class DataGenerators {
         gen.addProvider(event.includeServer(), blockTagsProvider);
 
         gen.addProvider(event.includeServer(), new ModItemTagProvider(packOutput, lookupProvider, blockTagsProvider.contentsGetter(), existingFileHelper));
+        gen.addProvider(event.includeServer(), new EMDamageTypeTagProvider(packOutput, lookupProvider, existingFileHelper));
+
         gen.addProvider(event.includeClient(), new ModItemModelProvider(packOutput, existingFileHelper));
 
         gen.addProvider(event.includeServer(), new EMRecipeProvider(packOutput, lookupProvider));
