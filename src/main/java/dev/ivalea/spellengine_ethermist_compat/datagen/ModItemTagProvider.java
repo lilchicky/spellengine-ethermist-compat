@@ -22,7 +22,17 @@ public class ModItemTagProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
+        addHandle(ModItems.ARCANE_POWER_HANDLE.get());
         addHandle(ModItems.FIRE_POWER_HANDLE.get());
+        addHandle(ModItems.FROST_POWER_HANDLE.get());
+        addHandle(ModItems.HEALING_POWER_HANDLE.get());
+        addHandle(ModItems.LIGHTNING_POWER_HANDLE.get());
+        addHandle(ModItems.SOUL_POWER_HANDLE.get());
+
+        addHandle(ModItems.AIR_POWER_HANDLE.get());
+        addHandle(ModItems.EARTH_POWER_HANDLE.get());
+        addHandle(ModItems.WATER_POWER_HANDLE.get());
+        addHandle(ModItems.NATURE_POWER_HANDLE.get());
     }
 
     private void addHandle(Item handle) {

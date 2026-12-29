@@ -1,7 +1,43 @@
 {
   "creativetab.spellengine_ethermist_compat.item_tab":  "Spell Engine x Ethermist Compat",
 
+  "item.spellengine_ethermist_ethermist_compat.arcane_power_handle": "Arcane Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.arcane": "Amethyst Shard",
+  "item.spellengine_ethermist_compat.wand_handle.material.arcane.wand": "Arcane",
+
   "item.spellengine_ethermist_compat.fire_power_handle": "Blazing Handle",
   "item.spellengine_ethermist_compat.wand_handle.material.fire": "Blaze Powder",
-  "item.spellengine_ethermist_compat.wand_handle.material.fire.wand": "Blazing"
+  "item.spellengine_ethermist_compat.wand_handle.material.fire.wand": "Blazing",
+
+  "item.spellengine_ethermist_compat.frost_power_handle": "Frosty Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.frost": "Packed Ice",
+  "item.spellengine_ethermist_compat.wand_handle.material.frost.wand": "Frosty",
+
+  "item.spellengine_ethermist_compat.healing_power_handle": "Healing Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.healing": "Ghast Tear",
+  "item.spellengine_ethermist_compat.wand_handle.material.healing.wand": "Healing",
+
+  "item.spellengine_ethermist_compat.lightning_power_handle": "Shocking Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.lightning": "Lightning Rod",
+  "item.spellengine_ethermist_compat.wand_handle.material.lightning.wand": "Shocking",
+
+  "item.spellengine_ethermist_compat.soul_power_handle": "Soul Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.soul": "Wither Rose",
+  "item.spellengine_ethermist_compat.wand_handle.material.soul.wand": "Soul",
+
+  "item.spellengine_ethermist_compat.air_power_handle": "Airy Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.air": "Wither Rose",
+  "item.spellengine_ethermist_compat.wand_handle.material.air.wand": "Airy",
+
+  "item.spellengine_ethermist_compat.earth_power_handle": "Earthen Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.earth": "Dirt",
+  "item.spellengine_ethermist_compat.wand_handle.material.earth.wand": "Earthen",
+
+  "item.spellengine_ethermist_compat.water_power_handle": "Soaked Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.water": "Kelp",
+  "item.spellengine_ethermist_compat.wand_handle.material.water.wand": "Soaked",
+
+  "item.spellengine_ethermist_compat.nature_power_handle": "Floral Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.nature": "Saplings",
+  "item.spellengine_ethermist_compat.wand_handle.material.nature.wand": "Floral"
 }

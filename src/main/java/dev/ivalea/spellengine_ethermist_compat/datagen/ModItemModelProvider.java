@@ -17,7 +17,17 @@ public class ModItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
+        wandHandle(ModItems.ARCANE_POWER_HANDLE);
         wandHandle(ModItems.FIRE_POWER_HANDLE);
+        wandHandle(ModItems.FROST_POWER_HANDLE);
+        wandHandle(ModItems.HEALING_POWER_HANDLE);
+        wandHandle(ModItems.LIGHTNING_POWER_HANDLE);
+        wandHandle(ModItems.SOUL_POWER_HANDLE);
+
+        wandHandle(ModItems.AIR_POWER_HANDLE);
+        wandHandle(ModItems.EARTH_POWER_HANDLE);
+        wandHandle(ModItems.WATER_POWER_HANDLE);
+        wandHandle(ModItems.NATURE_POWER_HANDLE);
     }
 
     public void wandHandle(DeferredItem<?> item) {

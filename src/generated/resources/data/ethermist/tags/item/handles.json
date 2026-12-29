@@ -1,5 +1,14 @@
 {
   "values": [
-    "spellengine_ethermist_compat:fire_power_handle"
+    "spellengine_ethermist_compat:arcane_power_handle",
+    "spellengine_ethermist_compat:fire_power_handle",
+    "spellengine_ethermist_compat:frost_power_handle",
+    "spellengine_ethermist_compat:healing_power_handle",
+    "spellengine_ethermist_compat:lightning_power_handle",
+    "spellengine_ethermist_compat:soul_power_handle",
+    "spellengine_ethermist_compat:air_power_handle",
+    "spellengine_ethermist_compat:earth_power_handle",
+    "spellengine_ethermist_compat:water_power_handle",
+    "spellengine_ethermist_compat:nature_power_handle"
   ]
 }

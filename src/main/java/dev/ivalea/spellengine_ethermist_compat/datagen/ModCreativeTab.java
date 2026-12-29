@@ -20,7 +20,17 @@ public class ModCreativeTab {
             .title(Component.translatable("creativetab.spellengine_ethermist_compat.item_tab"))
             .displayItems(((itemDisplayParameters, output) -> {
 
+                output.accept(ModItems.ARCANE_POWER_HANDLE);
                 output.accept(ModItems.FIRE_POWER_HANDLE);
+                output.accept(ModItems.FROST_POWER_HANDLE);
+                output.accept(ModItems.HEALING_POWER_HANDLE);
+                output.accept(ModItems.LIGHTNING_POWER_HANDLE);
+                output.accept(ModItems.SOUL_POWER_HANDLE);
+
+                output.accept(ModItems.AIR_POWER_HANDLE);
+                output.accept(ModItems.EARTH_POWER_HANDLE);
+                output.accept(ModItems.WATER_POWER_HANDLE);
+                output.accept(ModItems.NATURE_POWER_HANDLE);
 
             }))
             .build()
