@@ -168,6 +168,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             spell_engine_version   : spell_engine_version,
             cloth_config_version   : cloth_config_version,
             ethermist_version      : ethermist_version,
+            mrpg_lib_version       : mrpg_lib_version,
     ]
     inputs.properties replaceProperties
     expand replaceProperties
@@ -192,6 +193,7 @@ tasks.named('processResources', ProcessResources).configure {
             spell_engine_version   : spell_engine_version,
             cloth_config_version   : cloth_config_version,
             ethermist_version      : ethermist_version,
+            mrpg_lib_version       : mrpg_lib_version,
     ]
 
     inputs.properties replaceProperties
