@@ -21,7 +21,7 @@ public class MoreRPGHandles {
             MoreSpellSchools.AIR.attributeEntry,
             7f,
             new float[]{0.6627f, 0.6627f, 0.6627f},
-            Ingredient.of(Items.WITHER_ROSE)
+            Ingredient.of(Items.WIND_CHARGE)
     ));
 
     public static final DeferredHolder<WandHandle, WandHandle> EARTH = WAND_HANDLES.register("earth", () -> ItemUtil.handle(

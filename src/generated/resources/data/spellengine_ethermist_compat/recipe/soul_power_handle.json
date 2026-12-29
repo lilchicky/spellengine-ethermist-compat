@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "b": {
+      "item": "minecraft:stick"
+    },
+    "c": {
+      "item": "minecraft:wither_rose"
+    }
+  },
+  "pattern": [
+    " ba",
+    "bcb",
+    "ab "
+  ],
+  "result": {
+    "count": 1,
+    "id": "spellengine_ethermist_compat:soul_power_handle"
+  }
+}
