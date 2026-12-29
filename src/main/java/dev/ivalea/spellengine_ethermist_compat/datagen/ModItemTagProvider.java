@@ -9,6 +9,8 @@ import net.minecraft.data.tags.ItemTagsProvider;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import net.spell_engine.api.tags.SpellEngineItemTags;
+import net.spell_power.api.SpellPowerTags;
 
 import javax.annotation.Nullable;
 import java.util.concurrent.CompletableFuture;
@@ -33,6 +35,13 @@ public class ModItemTagProvider extends ItemTagsProvider {
         addHandle(ModItems.EARTH_POWER_HANDLE.get());
         addHandle(ModItems.WATER_POWER_HANDLE.get());
         addHandle(ModItems.NATURE_POWER_HANDLE.get());
+
+        tag(SpellPowerTags.Items.Enchantable.CRITICAL_CHANCE).addTag(EMTags.Items.WANDS);
+        tag(SpellPowerTags.Items.Enchantable.CRITICAL_DAMAGE).addTag(EMTags.Items.WANDS);
+        tag(SpellPowerTags.Items.Enchantable.HASTE).addTag(EMTags.Items.WANDS);
+        tag(SpellPowerTags.Items.Enchantable.SPELL_POWER_GENERIC).addTag(EMTags.Items.WANDS);
+
+        tag(SpellEngineItemTags.ENCHANTABLE_SPELL_INFINITY).addTag(EMTags.Items.WANDS);
     }
 
     private void addHandle(Item handle) {
