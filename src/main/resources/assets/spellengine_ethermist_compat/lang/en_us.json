@@ -1,7 +1,7 @@
 {
   "creativetab.spellengine_ethermist_compat.item_tab":  "Spell Engine x Ethermist Compat",
 
-  "item.spellengine_ethermist_ethermist_compat.arcane_power_handle": "Arcane Handle",
+  "item.spellengine_ethermist_compat.arcane_power_handle": "Arcane Handle",
   "item.spellengine_ethermist_compat.wand_handle.material.arcane": "Amethyst Shard",
   "item.spellengine_ethermist_compat.wand_handle.material.arcane.wand": "Arcane",
 
