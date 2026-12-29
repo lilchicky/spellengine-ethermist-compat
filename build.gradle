@@ -27,7 +27,28 @@ sourceSets.main.resources {
 }
 
 repositories {
-    // Add here additional repositories if required by some of the dependencies below.
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content {
+            includeGroup 'maven.modrinth'
+        }
+    }
+
+    maven {
+        name = "KosmX"
+        url = "https://maven.kosmx.dev/"
+    }
+
+    maven {
+        name = "Shedaniel"
+        url = "https://maven.shedaniel.me/"
+    }
+
+    maven {
+        name = 'Ethermist'
+        url = uri('https://ivalea.dev/maven/releases')
+    }
 }
 
 base {
@@ -116,27 +137,14 @@ configurations {
 }
 
 dependencies {
-    // Example optional mod dependency with JEI
-    // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
-    // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"
-    // compileOnly "mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}"
-    // We add the full version to localRuntime, not runtimeOnly, so that we do not publish a dependency on it
-    // localRuntime "mezz.jei:jei-${mc_version}-neoforge:${jei_version}"
-
-    // Example mod dependency using a mod jar from ./libs with a flat dir repository
-    // This maps to ./libs/coolmod-${mc_version}-${coolmod_version}.jar
-    // The group id is ignored when searching -- in this case, it is "blank"
-    // implementation "blank:coolmod-${mc_version}:${coolmod_version}"
-
-    // Example mod dependency using a file as dependency
-    // implementation files("libs/coolmod-${mc_version}-${coolmod_version}.jar")
-
-    // Example project dependency using a sister or child project:
-    // implementation project(":myproject")
-
-    // For more info:
-    // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
-    // http://www.gradle.org/docs/current/userguide/dependency_management.html
+    implementation "maven.modrinth:spell-engine:${project.spell_engine_version}+1.21.1-neoforge"
+    implementation "maven.modrinth:spell-power:${project.spell_power_version}+1.21.1-neoforge"
+    compileOnly "dev.kosmx.player-anim:player-animation-lib-forge:${project.player_anim_version}+1.21.1"
+    localRuntime "dev.kosmx.player-anim:player-animation-lib-forge:${project.player_anim_version}+1.21.1"
+    compileOnly "me.shedaniel.cloth:cloth-config-neoforge:${project.cloth_config_version}"
+    localRuntime "me.shedaniel.cloth:cloth-config-neoforge:${project.cloth_config_version}"
+    compileOnly "dev.ivalea.ethermist:ethermist:${project.ethermist_version}"
+    localRuntime "dev.ivalea.ethermist:ethermist:${project.ethermist_version}"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
@@ -151,11 +159,44 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_name               : mod_name,
             mod_license            : mod_license,
             mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description,
+            player_anim_version    : player_anim_version,
+            spell_power_version    : spell_power_version,
+            spell_engine_version   : spell_engine_version,
+            cloth_config_version   : cloth_config_version,
+            ethermist_version      : ethermist_version,
     ]
     inputs.properties replaceProperties
     expand replaceProperties
     from "src/main/templates"
     into "build/generated/sources/modMetadata"
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description,
+            player_anim_version    : player_anim_version,
+            spell_power_version    : spell_power_version,
+            spell_engine_version   : spell_engine_version,
+            cloth_config_version   : cloth_config_version,
+            ethermist_version      : ethermist_version,
+    ]
+
+    inputs.properties replaceProperties
+
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand replaceProperties
+    }
 }
 // Include the output of "generateModMetadata" as an input directory for the build
 // this works with both building through Gradle and the IDE.
