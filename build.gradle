@@ -145,8 +145,8 @@ dependencies {
     localRuntime "me.shedaniel.cloth:cloth-config-neoforge:${project.cloth_config_version}"
     compileOnly "dev.ivalea.ethermist:ethermist:${project.ethermist_version}"
     localRuntime "dev.ivalea.ethermist:ethermist:${project.ethermist_version}"
-    compileOnly "maven.modrinth:Wkc3lwHo:aYw4LYyV"
-    localRuntime "maven.modrinth:Wkc3lwHo:aYw4LYyV"
+    compileOnly "maven.modrinth:Wkc3lwHo:xKCPgUwd"
+    localRuntime "maven.modrinth:Wkc3lwHo:xKCPgUwd"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

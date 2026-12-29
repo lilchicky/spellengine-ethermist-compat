@@ -1,5 +1,6 @@
 package dev.ivalea.spellengine_ethermist_compat.datagen;
 
+import com.mrpg_lib.datagen.MrpgDamageTypeTags;
 import dev.ivalea.ethermist.datagen.tags.EMTags;
 import dev.ivalea.spellengine_ethermist_compat.SpellEngineEthermistCompat;
 import dev.ivalea.spellengine_ethermist_compat.item.ModItems;

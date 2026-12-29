@@ -1,12 +1,12 @@
 package dev.ivalea.spellengine_ethermist_compat.item;
 
+import com.mrpg_lib.compat.spell_power.MoreSpellSchools;
 import dev.ivalea.ethermist.item.wands.wand_handle_effects.WandHandle;
 import dev.ivalea.ethermist.util.EMRegistries;
 import dev.ivalea.spellengine_ethermist_compat.SpellEngineEthermistCompat;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
-import net.more_rpg_classes.custom.MoreSpellSchools;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
