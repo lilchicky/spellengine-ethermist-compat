@@ -1,5 +1,8 @@
 package dev.ivalea.spellengine_ethermist_compat;
 
+import dev.ivalea.spellengine_ethermist_compat.datagen.ModCreativeTab;
+import dev.ivalea.spellengine_ethermist_compat.item.Handles;
+import dev.ivalea.spellengine_ethermist_compat.item.ModItems;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import org.slf4j.Logger;
@@ -20,6 +23,11 @@ public class SpellEngineEthermistCompat {
 
     public SpellEngineEthermistCompat(IEventBus bus, ModContainer modContainer) {
         NeoForge.EVENT_BUS.register(this);
+
+        Handles.register(bus);
+        ModItems.register(bus);
+
+        ModCreativeTab.register(bus);
     }
 
     @SubscribeEvent
