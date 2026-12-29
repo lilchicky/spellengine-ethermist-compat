@@ -22,7 +22,6 @@ public class Handles {
             WAND_HANDLES.register("fire", () ->
                     new WandHandle(
                             ResourceLocation.fromNamespaceAndPath(SpellEngineEthermistCompat.MODID, "fire"),
-                            "fire",
                             List.of(
                                     new WandAttributeState.WandAttributeHolder(
                                             "modify_fire_power",
@@ -32,7 +31,7 @@ public class Handles {
                                             WandAttributeState.Operation.ADDITION
                                     )
                             ),
-                            new float[]{203.0f, 85.0f, 0.0f},
+                            new float[]{0.7961f, 0.3333f, 0.0f},
                             () -> Ingredient.of(Items.BLAZE_POWDER),
                             true,
                             false

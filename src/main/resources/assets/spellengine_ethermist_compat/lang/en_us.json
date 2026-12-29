@@ -1,6 +1,7 @@
 {
   "creativetab.spellengine_ethermist_compat.item_tab":  "Spell Engine x Ethermist Compat",
 
-  "item.spellengine_ethermist_compat.fire_power_handle": "Fire Power Handle",
-  "item.ethermist.wand_handle.fire.desc": "Handle Material: Blaze Powder"
+  "item.spellengine_ethermist_compat.fire_power_handle": "Blazing Handle",
+  "item.spellengine_ethermist_compat.wand_handle.material.fire": "Blaze Powder",
+  "item.spellengine_ethermist_compat.wand_handle.material.fire.wand": "Blazing"
 }
